@@ -1,8 +1,21 @@
-# Internet of Things and Our Schools Environments                                                                             
-## Description
-This project is designed and developed for the use in STEM. 
+# Internet of Things and the Schools Environments        
 
-This project, aligned with the [Curriculum](https://www.gov.uk/national-curriculum) and Engineering Habits of Mind  [(EHoM)](https://www.raeng.org.uk/publications/reports/thinking-like-an-engineer-implications-full-report), allows teachers and students to: gather data from sensors in a school environment; examine and analyse the data in their school’s computer laboratories and social spaces using the internet and Microbits; and programme actuators to react to the data.  
+This Wiki contains all the information required for this project. 
+
+ - [Project Description]() -> What this is all about!
+ - [Research Topics]() -> Pointers on where to look for information not provided here for futher reading and advanced understanding, beyond first principles...
+ - [What is Environmental IoT?]() -> Some more background on what environmental IoT is
+ - [Software Installation]() -> How to setup the software envrionment
+ - [Hardware/Compontents]() -> Specification of the all the hardware used and why.
+ - [Workshops]() -> This will take you to all the teaching material for each workshop
+ - [Physical Computing]() -> This section will show you how to construct the Environmental Sensor IoT kit 
+ - [Codethrough]() -> You will find step-by-step instructions of how to write the code for the Environmental Sensor IoT kit 
+ - [Quizzes]() -> Here are the quizzes, one for the beginning, middle and end of the project, for educator and the educated! 
+ - [...Coming Soon...]() -> a working progress, the master class...
+
+
+
+
 
 Activities include: selecting and constructing sensor networks to suit environmental problems; examining data sets; negotiating team roles for installing and coding; testing hardware; working scientifically through enquiry and dialogue across STEM subject areas; and examining industrial, scientific and medical [grand challenges](https://www.gov.uk/government/publications/industrial-strategy-the-grand-challenges/industrial-strategy-the-grand-challenges)
 
@@ -43,7 +56,14 @@ Name            | Image
 NodeMcu pinout         | ![](https://raw.githubusercontent.com/CompEng0001/BeeSensors_STEM/master/Media/NodeMCU_pinout.png)
 
 ## Usage
-Once installed this is how it works and how you can access the data etc.
+Once installed this is how it works and how you can access the data etc
+
+## Preliminary stuff
+
+## Description
+This project is designed and developed for the use in STEM. 
+
+This project, aligned with the [Curriculum](https://www.gov.uk/national-curriculum) and Engineering Habits of Mind  [(EHoM)](https://www.raeng.org.uk/publications/reports/thinking-like-an-engineer-implications-full-report), allows teachers and students to: gather data from sensors in a school environment; examine and analyse the data in their school’s computer laboratories and social spaces using the internet and Microbits; and programme actuators to react to the data.  
 
 ## Contribution
 Author: [CompEng0001](https://github.com/CompEng0001)
