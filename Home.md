@@ -27,8 +27,11 @@ Author: [CompEng0001](https://github.com/CompEng0001)
 Contributor: [Phil Moffitt](https://github.com/philipgmoffitt) 
 
 ### Sponsors
+
 [STEM Hub Kent and Medway]()
+
 [ARM]()
+
 [Microbit.org]()
 
 ## Licensing 
