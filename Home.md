@@ -27,6 +27,9 @@ Author: [CompEng0001](https://github.com/CompEng0001)
 Contributor: [Phil Moffitt](https://github.com/philipgmoffitt) 
 
 ### Sponsors
+[Institution of Engineering and Technology]()
+
+[Institution of Mechanical Engineers]()
 
 [STEM Hub Kent and Medway]()
 
