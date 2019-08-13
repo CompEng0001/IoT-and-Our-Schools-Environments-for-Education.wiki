@@ -2,7 +2,7 @@
 
 This Wiki contains all the information required for this project. 
 
- - [Project Description]() -> What this is all about!
+ - [Project Description](https://github.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/wiki/Project-Description) -> What this is all about!
  - [Research Topics]() -> Pointers on where to look for information not provided here for futher reading and advanced understanding, beyond first principles...
  - [What is Environmental IoT?]() -> Some more background on what environmental IoT is
  - [Software Installation]() -> How to setup the software envrionment
