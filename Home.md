@@ -12,16 +12,15 @@ This Wiki contains all the information required for this project.
  - [Codethrough]() -> You will find step-by-step instructions of how to write the code for the Environmental Sensor IoT kit 
  - [Quizzes]() -> Here are the quizzes, one for the beginning, middle and end of the project, for educator and the educated! 
  - [...Coming Soon...]() -> a working progress, the master class...
-
-Activities include: selecting and constructing sensor networks to suit environmental problems; examining data sets; negotiating team roles for installing and coding; testing hardware; working scientifically through enquiry and dialogue across STEM subject areas; and examining industrial, scientific and medical [grand challenges](https://www.gov.uk/government/publications/industrial-strategy-the-grand-challenges/industrial-strategy-the-grand-challenges)
-
 ## Preliminary stuff
 
-## Description
-This project is designed and developed for the use in STEM. 
+### Description
 
-This project, aligned with the [Curriculum](https://www.gov.uk/national-curriculum) and Engineering Habits of Mind  [(EHoM)](https://www.raeng.org.uk/publications/reports/thinking-like-an-engineer-implications-full-report), allows teachers and students to: gather data from sensors in a school environment; examine and analyse the data in their school’s computer laboratories and social spaces using the internet and Microbits; and programme actuators to react to the data.  
+ 
+This project, aligned with the [Curriculum](https://www.gov.uk/national-curriculum) and Engineering Habits of Mind  [(EHoM)](https://www.raeng.org.uk/publications/reports/thinking-like-an-engineer-implications-full-report), allows teachers and students to: gather data from sensors in a school environment; examine and analyse the data in their school’s computer laboratories and social spaces using the internet and Microbits; and programme actuators to react to the data.
 
+Activities include: selecting and constructing sensor networks to suit environmental problems; examining data sets; negotiating team roles for installing and coding; testing hardware; working scientifically through enquiry and dialogue across STEM subject areas; and examining industrial, scientific and medical [grand challenges](https://www.gov.uk/government/publications/industrial-strategy-the-grand-challenges/industrial-strategy-the-grand-challenges)
+  
 ## Contribution
 Author: [CompEng0001](https://github.com/CompEng0001)
 Contributor: [Phil Moffitt](https://github.com/philipgmoffitt)
