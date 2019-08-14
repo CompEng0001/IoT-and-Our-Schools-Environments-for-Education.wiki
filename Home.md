@@ -2,24 +2,29 @@
 
 This Wiki contains all the information required for this project. 
 
- - [Project Description](https://github.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/wiki/Project-Description) -> What this is all about!
- - [Research Topics](https://github.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/wiki/Research-Topics) -> Pointers on where to look for information not provided here for futher reading and advanced understanding, beyond first principles...
- - [Software Installation](https://github.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/wiki/Software-Installation) -> How to setup the software envrionment
- - [Hardware/Compontents](https://github.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/wiki/Hardware--&-Components) -> Specification of the all the hardware used and why.
- - [Workshops]() -> This will take you to all the teaching material for each workshop
- - [Physical Computing](https://github.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/wiki/Physical-Computing) -> This section will show you how to construct the Environmental Sensor IoT kit 
- - [Codethrough](https://github.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/wiki/Codethrough) -> You will find step-by-step instructions of how to write the code for the Environmental Sensor IoT kit 
- - [Quizzes](https://github.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/wiki/Quizzes) -> Here are the quizzes, one for the beginning, middle and end of the project, for educator and the educated! 
+ - [Project Description](https://github.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/wiki/Project-Description)
+ - [Research Topics](https://github.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/wiki/Research-Topics) 
+ - [Software Installation](https://github.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/wiki/Software-Installation) 
+ - [Hardware/Components](https://github.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/wiki/Hardware--&-Components) 
+ - [Workshops](https://github.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/wiki/Workshops) 
+ - [Physical Computing](https://github.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/wiki/Physical-Computing) 
+ - [Codethrough](https://github.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/wiki/Codethrough) 
+ - [Quizzes](https://github.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/wiki/Quizzes) 
  - [...Coming Soon...]() -> a working progress, the master class...
-### Preliminary stuff
 
-### Description
+### Getting started
+Start at the Project Description and move to the Workshop page that lists all the presentation slides for each workshop. 
 
- 
-This project, aligned with the [Curriculum](https://www.gov.uk/national-curriculum) and Engineering Habits of Mind  [(EHoM)](https://www.raeng.org.uk/publications/reports/thinking-like-an-engineer-implications-full-report), allows teachers and students to: gather data from sensors in a school environment; examine and analyse the data in their school’s computer laboratories and social spaces using the internet and Microbits; and programme actuators to react to the data.
+You will need to make sure that the PCs or laptops you are using have the Arduino IDE installed, instructions are found [here](https://github.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/wiki/Software-Installation)
 
-Activities include: selecting and constructing sensor networks to suit environmental problems; examining data sets; negotiating team roles for installing and coding; testing hardware; working scientifically through enquiry and dialogue across STEM subject areas; and examining industrial, scientific and medical [grand challenges](https://www.gov.uk/government/publications/industrial-strategy-the-grand-challenges/industrial-strategy-the-grand-challenges)
-  
+**Components** has a list of all of components provided and their specifications and to assembly instructions are in the **Physical Computing** page.
+
+A guide and breakdown of the code is provided in the **Codethrough** page.
+
+Finally, you will find three quizzes in the **Quizzes** page.
+
+If in doubt leave a message on the [Help]() page.
+
 ### Contribution
 
 Author: [CompEng0001](https://github.com/CompEng0001)
