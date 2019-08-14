@@ -1,4 +1,4 @@
-## Internet of Things and the Schools Environments        
+## Internet of Things and the Schools Environments  <img align="right" width="100" height="100" src="https://github.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/blob/master/Media/Logo.png">)
 
 This Wiki contains all the information required for this project. 
 
@@ -13,9 +13,9 @@ This Wiki contains all the information required for this project.
  - [...Coming Soon...]() -> a working progress, the master class...
 
 ### Getting started
-Start at the Project Description and move to the Workshop page that lists all the presentation slides for each workshop. 
+Start at the **Project Description** and move to the **Workshop** page that lists all the presentation slides for each workshop. 
 
-You will need to make sure that the PCs or laptops you are using have the Arduino IDE installed, instructions are found [here](https://github.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/wiki/Software-Installation)
+You will need to make sure that the PCs or laptops you are using have the Arduino IDE installed, instructions are found on the **Software Installation** page.
 
 **Components** has a list of all of components provided and their specifications and to assembly instructions are in the **Physical Computing** page.
 
