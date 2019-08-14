@@ -1,4 +1,4 @@
-# Internet of Things and the Schools Environments        
+## Internet of Things and the Schools Environments        
 
 This Wiki contains all the information required for this project. 
 
@@ -11,7 +11,7 @@ This Wiki contains all the information required for this project.
  - [Codethrough](https://github.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/wiki/Codethrough) -> You will find step-by-step instructions of how to write the code for the Environmental Sensor IoT kit 
  - [Quizzes](https://github.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/wiki/Quizzes) -> Here are the quizzes, one for the beginning, middle and end of the project, for educator and the educated! 
  - [...Coming Soon...]() -> a working progress, the master class...
-## Preliminary stuff
+### Preliminary stuff
 
 ### Description
 
@@ -20,7 +20,7 @@ This project, aligned with the [Curriculum](https://www.gov.uk/national-curricul
 
 Activities include: selecting and constructing sensor networks to suit environmental problems; examining data sets; negotiating team roles for installing and coding; testing hardware; working scientifically through enquiry and dialogue across STEM subject areas; and examining industrial, scientific and medical [grand challenges](https://www.gov.uk/government/publications/industrial-strategy-the-grand-challenges/industrial-strategy-the-grand-challenges)
   
-## Contribution
+### Contribution
 
 Author: [CompEng0001](https://github.com/CompEng0001)
 
@@ -29,7 +29,7 @@ Contributor: [Phil Moffitt](https://github.com/philipgmoffitt)
 ### Sponsors
 [Institution of Engineering and Technology]() | [Institution of Mechanical Engineers]() | [STEM Hub Kent and Medway]() | [ARM]() | [Microbit.org]()
 
-## Licensing 
+### Licensing 
 <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>.
 
 * Libraries
