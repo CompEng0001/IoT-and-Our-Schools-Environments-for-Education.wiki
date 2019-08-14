@@ -26,8 +26,12 @@ Author: [CompEng0001](https://github.com/CompEng0001)
 
 Contributor: [Phil Moffitt](https://github.com/philipgmoffitt) 
 
-### Sponsors
-[Institution of Engineering and Technology]() | [Institution of Mechanical Engineers]() | [STEM Hub Kent and Medway]() | [ARM]() | [Microbit.org]()
+### Sponsor
+[![](https://www.stem.org.uk/sites/all/themes/custom/stem_base/assets/img/patterns/logo-stem-new.svg)](http://www.thestemhub.org.uk) 
+
+### Support
+[![](https://tse1.mm.bing.net/th?id=OIP.N3KKgU2Xe8j0hgdxTdyncgAAAA&pid=Api)](https://www.theiet.org/career/routes-to-engineering/stem-education/)[![](https://tse4.mm.bing.net/th?id=OIP.YzSxtA7p51kGyMXtT-wo3AAAAA&pid=Api)](https://www.imeche.org/careers-education/education-engagement-and-outreach)
+[Arm](https://www.arm.com/resources/education/schools) 
 
 ### Licensing 
 <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>.
