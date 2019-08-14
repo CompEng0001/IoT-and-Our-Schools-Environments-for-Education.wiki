@@ -4,12 +4,12 @@ This Wiki contains all the information required for this project.
 
  - [Project Description](https://github.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/wiki/Project-Description) -> What this is all about!
  - [Research Topics](https://github.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/wiki/Research-Topics) -> Pointers on where to look for information not provided here for futher reading and advanced understanding, beyond first principles...
- - [Software Installation]() -> How to setup the software envrionment
- - [Hardware/Compontents]() -> Specification of the all the hardware used and why.
+ - [Software Installation](https://github.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/wiki/Software-Installation) -> How to setup the software envrionment
+ - [Hardware/Compontents](https://github.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/wiki/Hardware--&-Components) -> Specification of the all the hardware used and why.
  - [Workshops]() -> This will take you to all the teaching material for each workshop
- - [Physical Computing]() -> This section will show you how to construct the Environmental Sensor IoT kit 
- - [Codethrough]() -> You will find step-by-step instructions of how to write the code for the Environmental Sensor IoT kit 
- - [Quizzes]() -> Here are the quizzes, one for the beginning, middle and end of the project, for educator and the educated! 
+ - [Physical Computing](https://github.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/wiki/Physical-Computing) -> This section will show you how to construct the Environmental Sensor IoT kit 
+ - [Codethrough](https://github.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/wiki/Codethrough) -> You will find step-by-step instructions of how to write the code for the Environmental Sensor IoT kit 
+ - [Quizzes](https://github.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/wiki/Quizzes) -> Here are the quizzes, one for the beginning, middle and end of the project, for educator and the educated! 
  - [...Coming Soon...]() -> a working progress, the master class...
 ## Preliminary stuff
 
