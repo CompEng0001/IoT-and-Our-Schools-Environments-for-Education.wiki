@@ -23,7 +23,7 @@ A guide and breakdown of the code is provided in the **Codethrough** page.
 
 Finally, you will find three quizzes in the **Quizzes** page.
 
-If in doubt leave a message on the [Help]() page.
+If in doubt leave a message on the [Help](https://github.com/CompEng0001/IoT-and-Our-Schools-Environments-for-Education/issues) page.
 
 ### Contribution
 
