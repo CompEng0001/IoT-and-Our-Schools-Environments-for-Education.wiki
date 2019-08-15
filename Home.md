@@ -30,8 +30,3 @@ If in doubt leave a message on the [Help]() page.
 Author: [CompEng0001](https://github.com/CompEng0001)
 
 Contributor: [Phil Moffitt](https://github.com/philipgmoffitt) 
-
-
-### Support
-[![](https://tse1.mm.bing.net/th?id=OIP.N3KKgU2Xe8j0hgdxTdyncgAAAA&pid=Api)](https://www.theiet.org/career/routes-to-engineering/stem-education/)[![](https://tse4.mm.bing.net/th?id=OIP.YzSxtA7p51kGyMXtT-wo3AAAAA&pid=Api)](https://www.imeche.org/careers-education/education-engagement-and-outreach)
-[Arm](https://www.arm.com/resources/education/schools) 
