@@ -4,3 +4,6 @@
 **Libraries**
     * ThingSpeak -> [MIT]()
     * DHT Sensor library for ESPx ->  [GNU GENERAL PUBLIC LICENSE 2007](http://fsf.org/)
+
+## Sponsor
+[![](https://www.stem.org.uk/sites/all/themes/custom/stem_base/assets/img/patterns/logo-stem-new.svg)](http://www.thestemhub.org.uk)
