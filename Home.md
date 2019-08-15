@@ -1,15 +1,15 @@
-## Internet of Things and the Schools Environments  <img align="right" width="100" height="100" src="https://github.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/blob/master/Media/LogoGreen.png">
+## Internet of Things and the Schools Environments  <img align="right" width="100" height="100" src="https://github.com/CompEng0001/IoT-and-Our-Schools-Environments-for-Education/blob/master/Media/LogoGreen.png">
 
 This Wiki contains all the information required for this project. 
 
- - [Project Description](https://github.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/wiki/Project-Description)
- - [Research Topics](https://github.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/wiki/Research-Topics) 
- - [Software Installation](https://github.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/wiki/Software-Installation) 
- - [Hardware/Components](https://github.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/wiki/Hardware-Components) 
- - [Workshops](https://github.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/wiki/Workshops) 
- - [Physical Computing](https://github.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/wiki/Physical-Computing) 
- - [Codethrough](https://github.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/wiki/Codethrough) 
- - [Quizzes](https://github.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/wiki/Quizzes) 
+ - [Project Description](https://github.com/CompEng0001/IoT-and-Our-Schools-Environments-for-Education/wiki/Project-Description)
+ - [Research Topics](https://github.com/CompEng0001/IoT-and-Our-Schools-Environments-for-Education/wiki/Research-Topics) 
+ - [Software Installation](https://github.com/CompEng0001/IoT-and-Our-Schools-Environments-for-Education/wiki/Software-Installation) 
+ - [Hardware/Components](https://github.com/CompEng0001/IoT-and-Our-Schools-Environments-for-Education/wiki/Hardware-Components) 
+ - [Workshops](https://github.com/CompEng0001/IoT-and-Our-Schools-Environments-for-Education/wiki/Workshops) 
+ - [Physical Computing](https://github.com/CompEng0001/IoT-and-Our-Schools-Environments-for-Education/wiki/Physical-Computing) 
+ - [Codethrough](https://github.com/CompEng0001/IoT-and-Our-Schools-Environments-for-Education/wiki/Codethrough) 
+ - [Quizzes](https://github.com/CompEng0001/IoT-and-Our-Schools-Environments-for-Education/wiki/Quizzes) 
  - [...Coming Soon...]() -> a working progress, the master class...
 
 ### Getting started
