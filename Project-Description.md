@@ -1,4 +1,4 @@
-# Project 101 <img align="right" width="100" height="100" src="https://github.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/blob/master/Media/LogoPurple.png">
+# Project 101 <img align="right" width="100" height="100" src="https://github.com/CompEng0001/IoT-and-Our-Schools-Environments-for-Education/blob/master/Media/LogoPurple.png">
 
 **Welcome to the project!**
 
@@ -14,7 +14,7 @@ The Internet of Things (IoT) and Our Schools Envrionments for Education project 
 * What is the difference between raw data and processed data
 * To have given thought to pursuing a career in STEM
 
-> [Quizzes](https://github.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/wiki/Quizzes) are provided for the start, middle and end of the project both student and teacher
+> [Quizzes](https://github.com/CompEng0001/IoT-and-Our-Schools-Environments-for-Education/wiki/Quizzes) are provided for the start, middle and end of the project both student and teacher
 ## Problem-based Learning
 
 Problem-based learning will take the form of *Conceive*, *Design*, *Implement* and *Operate* ([CDIO](http://www.cdio.org/)) initiative.
