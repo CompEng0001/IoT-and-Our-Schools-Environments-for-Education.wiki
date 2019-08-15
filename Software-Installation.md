@@ -2,5 +2,13 @@
 
 ### Arduino IDE
 
-### Things Speak
+First we need to install the Arduino Integrated Development Environment (IDE). This where we will do our coding for the physical computing. 
 
+1. Go to www.arduino.com/... 
+And download the latest IDE. 
+2. Once installed we need to added some additional features. Go to....
+3. Libraries...
+4. Download IoTEnvironment.ino sketch from here and put into Arduino folder. 
+
+### Things Speak
+We need to create a free account for Thing speak,
