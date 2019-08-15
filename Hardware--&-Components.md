@@ -8,5 +8,5 @@ Ardunio MKR 1010 | <img src="https://raw.githubusercontent.com/CompEng0001/IoT-a
 MKR Grove Board  |  <img src="https://raw.githubusercontent.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/master/Media/ConnectorGroveBoard.jpg" width="250" height="187">
 BME280           | <img src="https://raw.githubusercontent.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/master/Media/BME280Sensor.jpg" width="90" height="180">
 Gas (MQ5)        | <img src="https://raw.githubusercontent.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/master/Media/MQ5GasSensor.jpg" width="250" height="187">
-Light sensor     | <img src="https://raw.githubusercontent.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/master/Media/LightsSensor.jpg" width="125" height="90">
+Light sensor     | <img src="https://raw.githubusercontent.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/master/Media/LightsSensor.jpg" width="100" height="90">
 Dust Sensor      | <img src="https://raw.githubusercontent.com/CompEng0001/IoT-and-Our-Schools-Enivronments-for-Education-/master/Media/DustsSensor.jpg" width="250" height="187">
