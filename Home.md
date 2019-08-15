@@ -37,7 +37,3 @@ Contributor: [Phil Moffitt](https://github.com/philipgmoffitt)
 ### Support
 [![](https://tse1.mm.bing.net/th?id=OIP.N3KKgU2Xe8j0hgdxTdyncgAAAA&pid=Api)](https://www.theiet.org/career/routes-to-engineering/stem-education/)[![](https://tse4.mm.bing.net/th?id=OIP.YzSxtA7p51kGyMXtT-wo3AAAAA&pid=Api)](https://www.imeche.org/careers-education/education-engagement-and-outreach)
 [Arm](https://www.arm.com/resources/education/schools) 
-
-* Libraries
-    * ThingSpeak -> [MIT]()
-    * DHT Sensor library for ESPx ->  [GNU GENERAL PUBLIC LICENSE 2007](http://fsf.org/)
