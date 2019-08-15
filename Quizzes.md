@@ -2,9 +2,17 @@
 
 > Quizzes are anonymous and are designed to measure impact of the project in 5 areas; *Affect*,  *Knowledge*, *Skills*, *Understanding/Context* & *Disposition*.
 
-## First Quiz
+## Students
 
-  **Student**
+> Students should fill out this survey **before** first workshop begins.
+
+  **[First Survey](https://www.surveymonkey.co.uk/r/MQYJBCV)**
+ 
+
+  **[Second Survey](https://www.surveymonkey.co.uk/r/MCB5YT3)**
+
+
+
 
   **Educator**
 
@@ -12,10 +20,6 @@
 
   **Student**
 
+   
   **Educator**
 
-## Third Quiz
-
-  **Student**
-
-  **Educator**
