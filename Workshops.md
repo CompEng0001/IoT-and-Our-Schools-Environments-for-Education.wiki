@@ -1,4 +1,4 @@
-## List of all workshop presentations <img align="right" width="100" height="100" src="https://github.com/CompEng0001/IoT-and-Our-Schools-Environments-for-Education/blob/master/Media/LogoPurple.png">
+## List of all workshop presentations <img align="right" width="100" height="100" src="https://github.com/CompEng0001/IoT-and-Our-Schools-Environments-for-Education/blob/master/Media/Logos/LogoPurple.png">
 
 > Go through the workshops numerically 1 to 5, each one should only take 20/30 minuets with a couple of exercise throughout.
 
