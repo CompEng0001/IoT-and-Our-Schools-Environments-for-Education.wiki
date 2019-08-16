@@ -12,22 +12,19 @@ First we need to install the Arduino Integrated Development Environment (IDE). T
 
 1. Go to [Arduino Software Page](https://www.arduino.cc/en/Main/Software#download) to download the latest version for your desktop. There is also a [Getting Started Page](https://www.arduino.cc/en/Guide/HomePage) that will help guide you through the simple process.   
 
-> Setup the IDE 
+### Setup the IDE 
 
-2. Line numbers and code folding
-[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/eiqmD2DzCXE/0.jpg)](http://www.youtube.com/watch?v=eiqmD2DzCXE)
+> Video guides redirect to our YouTube account.
 
+1. **Preferences**
 
-</p>
-
-> Now we can install the project dependent libraries.
+[![Ardunio Preference Video](http://img.youtube.com/vi/eiqmD2DzCXE/0.jpg)](http://www.youtube.com/watch?v=eiqmD2DzCXE)
   
-3. Board Manager 
+2. **Board Manager** 
 
-Open the Arduino IDE and navigate 
+3. **Libraries**
 
-3. Libraries...
-4. Download IoTEnvironment.ino sketch from here and put into Arduino folder. 
+4. **Downloading the Sketch**
 
 ### ThingSpeak
 We need to create a free account for Thing speak,
