@@ -2,7 +2,7 @@
 
 **Welcome to the project!**
 
-The Internet of Things (IoT) and Our Schools Envrionments for Education project is aimed to provide students with the means to access Science, Technology, Engineering and Mathematics (STEM) in a [problem-based learning](#project-based-learning) setting. In addition, the project will support and guide educators to confidently deliver this project effectively with minimal support. 
+The Internet of Things (IoT) and Our Schools Envrionments for Education project is aimed to provide students with the means to access Science, Technology, Engineering and Mathematics (STEM) in a [problem-based learning](#project-based-learning) setting. Additionally, the project will support and guide educators to confidently deliver this project effectively with minimal support. 
 
  > Where support is needed however, all you need to do is message on this [Help](https://github.com/CompEng0001/IoT-and-Our-Schools-Environments-for-Education/issues) Page.
 
