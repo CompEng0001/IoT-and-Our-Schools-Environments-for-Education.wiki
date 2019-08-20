@@ -16,15 +16,13 @@ First we need to install the Arduino Integrated Development Environment (IDE). T
 
 > Video guides redirect to our YouTube account.
 
-1. **Preferences**
+|1. **Preferences**| 2. **Board Manager** |
+|------------------|----------------------|
+|[![Ardunio Preference Video](https://img.youtube.com/vi/ZVXkX70abx8/0.jpg)](https://www.youtube.com/embed/ZVXkX70abx8)|[![Ardunio Board Manager Video](https://img.youtube.com/vi/rOFzGhGxHEk/0.jpg)](https://www.youtube.com/embed/rOFzGhGxHEk)|
+|3. **Libraries**|4. **Downloading the Sketch**|
+[![Ardunio Preference Video](https://img.youtube.com/vi/Iaq7BcZF2PM/0.jpg)](https://www.youtube.com/embed/Iaq7BcZF2PM)|
 
-[![Ardunio Preference Video](http://img.youtube.com/vi/eiqmD2DzCXE/0.jpg)](http://www.youtube.com/watch?v=eiqmD2DzCXE)
-  
-2. **Board Manager** 
 
-3. **Libraries**
-
-4. **Downloading the Sketch**
 
 ### ThingSpeak
 We need to create a free account for Thing speak,
