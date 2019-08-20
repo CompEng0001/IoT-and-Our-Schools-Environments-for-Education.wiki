@@ -18,7 +18,7 @@ First we need to install the Arduino Integrated Development Environment (IDE). T
 
 |1. **Preferences**| 2. **Board Manager** |
 |------------------|----------------------|
-|[![Ardunio Preference Video](https://img.youtube.com/vi/ZVXkX70abx8/0.jpg)](https://www.youtube.com/embed/ZVXkX70abx8)|[![Ardunio Board Manager Video](https://img.youtube.com/vi/rOFzGhGxHEk/0.jpg)](https://www.youtube.com/embed/rOFzGhGxHEk)|
+|[![Ardunio Preference Video](https://img.youtube.com/vi/ZVXkX70abx8/0.jpg)](https://www.youtube.com/embed/ZVXkX70abx8/?target=_blank)|[![Ardunio Board Manager Video](https://img.youtube.com/vi/rOFzGhGxHEk/0.jpg)](https://www.youtube.com/embed/rOFzGhGxHEk)|
 |3. **Libraries**|4. **Downloading the Sketch**|
 [![Ardunio Preference Video](https://img.youtube.com/vi/Iaq7BcZF2PM/0.jpg)](https://www.youtube.com/embed/Iaq7BcZF2PM)|
 
