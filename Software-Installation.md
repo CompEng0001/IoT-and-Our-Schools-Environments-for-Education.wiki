@@ -20,9 +20,7 @@ First we need to install the Arduino Integrated Development Environment (IDE). T
 |------------------|----------------------|
 |[![Ardunio Preference Video](https://img.youtube.com/vi/ZVXkX70abx8/0.jpg)](https://www.youtube.com/embed/ZVXkX70abx8)|[![Ardunio Board Manager Video](https://img.youtube.com/vi/rOFzGhGxHEk/0.jpg)](https://www.youtube.com/embed/rOFzGhGxHEk)|
 |3. **Libraries**|4. **Downloading the Sketch**|
-[![Ardunio Preference Video](https://img.youtube.com/vi/Iaq7BcZF2PM/0.jpg)](https://www.youtube.com/embed/Iaq7BcZF2PM)|
-
-
+[![Ardunio Preference Video](https://img.youtube.com/vi/Iaq7BcZF2PM/0.jpg)](https://www.youtube.com/embed/Iaq7BcZF2PM)|[![Ardunio Preference Video](https://img.youtube.com/vi/iY-Y0HTkW50/0.jpg)](https://www.youtube.com/embed/iY-Y0HTkW50)|
 
 ### ThingSpeak
 We need to create a free account for Thing speak,
