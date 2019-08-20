@@ -14,7 +14,7 @@ First we need to install the Arduino Integrated Development Environment (IDE). T
 
 ### Setup the IDE 
 
-> Video guides redirect to our YouTube account.
+> **Right click open in new tab** for Video guides on our YouTube account. 
 
 |1. **Preferences**| 2. **Board Manager** |
 |------------------|----------------------|
