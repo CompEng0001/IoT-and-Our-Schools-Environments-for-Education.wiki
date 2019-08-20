@@ -27,4 +27,4 @@ We need to create a free account for Thing speak,
 
 |1. **Account Sign Up**| 2. **Channel Setup** |
 |------------------|----------------------|
-|[![ThingSpeak Sign up](https://img.youtube.com/vi/https://youtu.be/0Ie7_0Bjyz0/0.jpg)](https://www.youtube.com/embed/https://youtu.be/0Ie7_0Bjyz0)|[![Ardunio Board Manager Video](https://img.youtube.com/vi/rOFzGhGxHEk/0.jpg)](https://www.youtube.com/embed/rOFzGhGxHEk)|
+|[![ThingSpeak Sign up](https://img.youtube.com/vi/0Ie7_0Bjyz0/0.jpg)](https://www.youtube.com/0Ie7_0Bjyz0)|
