@@ -6,4 +6,4 @@
     * DHT Sensor library for ESPx ->  [GNU GENERAL PUBLIC LICENSE 2007](http://fsf.org/)
 
 ## Sponsor
-<a rel="link" href="http://www.thestemhub.org.uk"> <img src="https://www.stem.org.uk/sites/all/themes/custom/stem_base/assets/img/patterns/logo-stem-new.svg" width="125" height="98"></a>
+<a rel="sponsor" href="http://www.thestemhub.org.uk/"><img alt="Stem Hub Kent & Medway" src="https://github.com/CompEng0001/IoT-and-Our-Schools-Environments-for-Education/blob/master/Media/Logos/thestemhubblue.jpg"/></a>
