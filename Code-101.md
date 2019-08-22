@@ -7,6 +7,8 @@ This document will guide you though an Arduino sketch that is written in the lan
 - [Function()](#function)
 - [Examples](#examples)
   - [No External Inputs](#no-external-inputs)
+  - [External Inputs](#external-inputs)
+
 
 ## Sketch 
 A sketch is the name that Arduino uses for a program. It's the unit of code that is uploaded to and run on an Arduino board.
