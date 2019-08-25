@@ -8,7 +8,7 @@ This Wiki contains all the information required for this project.
  - [Hardware/Components](https://github.com/CompEng0001/IoT-and-Our-Schools-Environments-for-Education/wiki/Hardware-Components) 
  - [Workshops](https://github.com/CompEng0001/IoT-and-Our-Schools-Environments-for-Education/wiki/Workshops) 
  - [Physical Computing](https://github.com/CompEng0001/IoT-and-Our-Schools-Environments-for-Education/wiki/Physical-Computing) 
- - [Code 101](https://github.com/CompEng0001/IoT-and-Our-Schools-Environments-for-Education/wiki/Code101)
+ - [Code 101](https://github.com/CompEng0001/IoT-and-Our-Schools-Environments-for-Education/wiki/Code-101)
  - [Codethrough](https://github.com/CompEng0001/IoT-and-Our-Schools-Environments-for-Education/wiki/Codethrough) 
  - [Quizzes](https://github.com/CompEng0001/IoT-and-Our-Schools-Environments-for-Education/wiki/Quizzes) 
  - [...Coming Soon...]() -> a working progress, the master class...
