@@ -5,5 +5,6 @@
 1. [What is the IoT?](https://github.com/CompEng0001/IoT-and-Our-Schools-Environments-for-Education/raw/master/Lessons/Introduction.pptx)
 2. [Sensors 101](https://github.com/CompEng0001/IoT-and-Our-Schools-Environments-for-Education/raw/master/Lessons/Sensors_101.pptx)
 3. [Intelligent or Smart](https://github.com/CompEng0001/IoT-and-Our-Schools-Environments-for-Education/raw/master/Lessons/Intelligent_or_Smart.pptx)
+4. [Basic Coding for Arduino](https://github.com/CompEng0001/IoT-and-Our-Schools-Environments-for-Education/raw/master/Lessons/Basic_Coding_for_Arduino.pptx)
 4. [Coding for Arduino](https://github.com/CompEng0001/IoT-and-Our-Schools-Environments-for-Education/raw/master/Lessons/Coding_for_Arduino.pptx)
 5. [Coding for Web GUI](https://github.com/CompEng0001/IoT-and-Our-Schools-Environments-for-Education/raw/master/Lessons/Coding_for_Web_GUI.pptx)
