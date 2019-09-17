@@ -1,7 +1,7 @@
 # Code 101
 This document will guide you though an Arduino sketch that is written in the language `C/C++`
 
-> **Note** this page is only a short basic introduction to the syntax, the [workshop](https://github.com/CompEng0001/IoT-and-Our-Schools-Environments-for-Education/raw/master/Lessons/Basic_Coding_for_Arduino.pptx) is for a more detailed explanation with further exercises. 
+> **Note** this page is only a short basic introduction to the syntax, the [workshop](https://github.com/CompEng0001/IoT-and-Our-Schools-Environments-for-Education/raw/master/Lessons/Basic_Coding_for_Arduino.pptx) provides a more detailed explanation with further exercises. 
 
 ## Contents
 
